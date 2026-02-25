@@ -1,0 +1,2 @@
+# myBoardGame
+cursor vive coding
